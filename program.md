@@ -116,10 +116,10 @@ public class DataMachinesMultiblock_CH {
 
 进行专门重写了序列化和反序列化方法的数据有：
 
-- `ItemData` 存储物品的材料，支持多种材料和对应的数量，对应的类型为`OreDictItemData`，详见 [附加：材料](additional_material.md)
+- `ItemData` 存储物品的材料，支持多种材料和对应的数量，对应的类型为`OreDictItemData`，详见 [附加：材料](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/additional_material)
 - `Item` 存储物品，对应的类型为 `ItemStack`，调用了 GT6 的 `ST.make()` 方法来通过 modID，物品名称，物品的 meta 值来创建 ItemStack，实现了和 `CraftTweaker` 一致的名称格式的我反序列化
 - `Material` 存储材料种类，对应的类型为 `OreDictMaterial`，直接调用 GT6 的 `OreDictMaterial.get()` 方法获取材料类型
-- `RecipeObject` 存储合成台的有序合成，对应的类型为 `Object[]`，详见 [合成表介绍](recipe.md)。其中对于已有的常量的反序列化使用了反射的方法实现
+- `RecipeObject` 存储合成台的有序合成，对应的类型为 `Object[]`，详见 [合成表介绍](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/recipe)。其中对于已有的常量的反序列化使用了反射的方法实现
 
 其中 `ItemData` `Item` `RecipeObject`（序列化方法已弃用） 都不提供序列化方法，而是实现给定文本的方式序列化。
 为了避免重复编写的问题，并且减少错误，在这些反序列化类中都提供了 `get()` 方法，使用给定的文本来得到所需的类

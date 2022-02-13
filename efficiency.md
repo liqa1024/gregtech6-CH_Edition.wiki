@@ -68,4 +68,4 @@
 | `Trinitanium`   特林钛合金 | `1500` |
 | `Graphene`      石墨烯   | `1500` |
 
-大型涡轮的效率还和机器长度有关，详见：[大型涡轮](large_motor.md)
+大型涡轮的效率还和机器长度有关，详见：[大型涡轮](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/large_motor)

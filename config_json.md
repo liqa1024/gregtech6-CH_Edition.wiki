@@ -41,7 +41,7 @@ GTCH 使用 JSON 格式存储复杂数据，或者一些自定义内容，如果
 - 机器的 `nbtHardness` 和 `nbtResistance`
 - 机器的 `stackSize` 堆叠数量
 - 机器的输入输出效率等属性
-- 机器的 `recipeObject` 合成表，详见 [合成表介绍](recipe.md)
+- 机器的 `recipeObject` 合成表，详见 [合成表介绍](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/recipe)
 - 以及其他的属性，可以参见对应机器的 wiki 或者 json 文件名称的字面意思
 - 后续更新会增加更多可修改的数据
 - 原则上可以直接增加或删除项目来添加或移除对应的机器
@@ -49,6 +49,6 @@ GTCH 使用 JSON 格式存储复杂数据，或者一些自定义内容，如果
 ## 附加（以`additional`开头的文件）
 
 目前包含
-- `additional_material` [附加：材料](additional_material.md)
+- `additional_material` [附加：材料](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/additional_material)
   - `IM_Init` 物品材料-初始化时期设置
   - `IM_PostInit` 物品材料-后初始化时期设置

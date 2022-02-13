@@ -31,8 +31,8 @@
 
 大型涡轮会从尾部底层的管道孔处自动输出废气或者蒸馏水，依旧保留底层泵出的功能来兼容旧的结构
 
-大型涡轮可以改变结构长度，更长的结构会有更高的输出功率和效率，详细参考[大型涡轮](large_motor.md)
+大型涡轮可以改变结构长度，更长的结构会有更高的输出功率和效率，详细参考[大型涡轮](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/large_motor)
 
-大型涡轮在运行时改变结构可能会发生爆炸，临界值是存储的能量达到`nbtPreheatEnergy`的`1/4`，可以在[配置文件](config_cfg.md)中关闭这个爆炸
+大型涡轮在运行时改变结构可能会发生爆炸，临界值是存储的能量达到`nbtPreheatEnergy`的`1/4`，可以在[配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg)中关闭这个爆炸
 
-由于改动较大，提供了参数可以在[配置文件](config_cfg.md)中修改回到原版的涡轮
+由于改动较大，提供了参数可以在[配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg)中修改回到原版的涡轮

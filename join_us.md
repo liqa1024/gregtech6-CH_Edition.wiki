@@ -9,6 +9,6 @@ fork 本项目，拷贝到本地，在根目录打开 powerShell （对于 windo
 - `./gradlew runServer` 在服务端上运行
 - 可以组合使用，例如 `./gradlew clean setupDevWorkspace setupDecompWorkspace`，清理并重新设置工作环境
 ## 你可以做什么
-切换到最新的分支了解我的进度，从 [TODO](todo.md) 中选择你感兴趣的并且我没有实现的内容来进行实现。
+切换到最新的分支了解我的进度，从 [TODO](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/todo) 中选择你感兴趣的并且我没有实现的内容来进行实现。
 
 为了防止你浪费你的时间，或者你有更好的想法，可以加入 QQ 群 [潘多拉茶壶催更群](https://jq.qq.com/?_wv=1027&k=oUd8S3Tt) 和我讨论。

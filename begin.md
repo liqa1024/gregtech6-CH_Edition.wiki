@@ -9,9 +9,9 @@
 和原版一样，此版本需要 [Minecraft Forge 1614](https://files.minecraftforge.net/maven/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar) 
 和前置 mod [CodeChickenCore](https://gregtech.overminddl1.com/codechicken/CodeChickenCore/1.7.10-1.0.7.47/CodeChickenCore-1.7.10-1.0.7.47-universal.jar) 以及 [CodeChickenLib](https://gregtech.overminddl1.com/codechicken/CodeChickenLib/1.7.10-1.1.3.140/CodeChickenLib-1.7.10-1.1.3.140-universal.jar)
 
-更新可以参看 [**Changelog**](changelog.md)， **注意其中某些内容可能会剧透**
+更新可以参看 [**Changelog**](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/changelog)， **注意其中某些内容可能会剧透**
 
-详细信息可以参考 [**wiki**](content.md)，**注意其中某些内容可能会剧透**
+详细信息可以参考 [**wiki**](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki)，**注意其中某些内容可能会剧透**
 
 ## 默认配置文件
 和原版不完全一样，由于许多机器的参数都使用了 json 格式，改成配置文件的方式存储，所以在进行版本更新时应当覆盖掉原本的 json 配置文件。
@@ -19,7 +19,7 @@
 
 如果你有进行了一些自定义修改，可以使用 git 来进行管理。
 
-关于 json 配置文件详见 [json 配置文件](config_json.md)
+关于 json 配置文件详见 [json 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_json)
 
 ## OmniOcular 配置文件
 增加的更多关键信息可以通过放大镜来得到，不过也对 OmniOcular 对应信息进行了修改和补充，
