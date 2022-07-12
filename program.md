@@ -258,14 +258,15 @@ public class MultiTileEntityXXX extends TileEntityBase09FacingSingle implements 
 }
 ```
 
-## 多方快部件材质
+# 多方快部件材质
 原版多方快部件没有每 tick 检测状态更改材质动画，所以多方快机器的动画只能在主方块完成，限制很大
 
 这里修改了多方快机器部件的材质代码，并且保持了不去做每 tick 检测，所以原则上和原本一样高效
 
 实现方法是扩展了原本多方快部件的材质种类变量 `mDesign`，将小于零的部分用于拓展的自定义材质，目前支持的自定义材质有：
-- `FLUID_EMITTER = -1` 流体输出口，与原本流体输出口不同的是其只会在主方块的背面方向绘制
-- `ENERGY_EMITTER_RU = -3` RU 输出口，与原本 RU 输出口不同的是其只会在主方块的背面方向绘制（后续会加入根据主方块活动状态切换是否旋转）
+- `TRANSPARENT = -1` 完全透明的多方快部件，用于大型坩埚这类多方快机器使用
+- `FLUID_EMITTER = -2` 流体输出口，与原本流体输出口不同的是其只会在主方块的背面方向绘制
+- `ENERGY_EMITTER_RU = -4` RU 输出口，与原本 RU 输出口不同的是其只会在主方块的背面方向绘制（后续会加入根据主方块活动状态切换是否旋转）
 
 由于 `mDesign` 已经占用了 greg 提供的 `getVisualData()` 的 1 byte 的大小，
 所以额外添加了 `getVisualData_CH()` 再来提供 1 byte 的大小用于传输图像数据（朝向，是否运行等）
@@ -275,5 +276,13 @@ public class MultiTileEntityXXX extends TileEntityBase09FacingSingle implements 
 ## 实战：让大型电炉的电线部件在工作时发光
 （WIP）
 
+# 光照修复
+TODO
+
 # 常数类
 位于 `data\CS_CH`，主要用来添加我需要的额外的 NBT 标签，以 `gtch.` 开头
+TODO
+
+# 通用工具类
+TODO
+

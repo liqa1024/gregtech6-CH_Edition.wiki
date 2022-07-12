@@ -10,6 +10,7 @@
   - [涡轮类](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/motor)
   - [大型涡轮](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/large_motor)
   - [格雷机器](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/machine)
+  - [流体管道](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/pipe_fluid)
 - 开发细节
   - [加入项目](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/join_us)
   - [基础知识](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/basic)
