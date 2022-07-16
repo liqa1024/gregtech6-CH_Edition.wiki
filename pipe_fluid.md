@@ -1,3 +1,5 @@
+**使用 [这个插件](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima) 让公式正常显示**
+
 # 流体管道
 此版本对原版的流体管道进行了较大的改动，主要是添加了一种流速稳定的流体管道，添加可以使用活动扳手设置流体管道优先输出方向或者限制输出方向，防止流体倒流的优化，限制管道流速的解决方案，管道染色和填充建筑泡沫的优化。
 
@@ -40,7 +42,7 @@
 ![pipe_pri_lim.png](picture/pipe_pri_lim.png)
 
 可以使用活动扳手调整输出面为 `优先输出`（短箭头），`限制输出`（长箭头），或者 `默认模式`（没有箭头），原版流体管道和稳定流速管道都可以进行设置。
-可以在[cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg)中修改这个标记的对比度。
+可以通过 [cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg) 中的 `mark_ratio` 选项来修改这个标记的对比度。
 
 默认的模式循环为 `优先输出`、`限制输出`、`默认模式`，可以通过潜行使用活动扳手来逆向循环。
 

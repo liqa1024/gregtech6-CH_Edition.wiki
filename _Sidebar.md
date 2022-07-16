@@ -19,4 +19,6 @@
     - [汉化文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#汉化文件)
     - [流体](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#流体)
     - [多方快部件材质](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#多方快部件材质)
+    - [光照修复](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#光照修复)
     - [常数类](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#常数类)
+    - [通用工具类](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/program#通用工具类)
