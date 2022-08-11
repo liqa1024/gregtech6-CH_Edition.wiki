@@ -294,10 +294,10 @@ TODO **近期会进行改动，因此即将过时**
 这可能是原版 gt 在较多密集机器时会发生卡顿的原因，这里最终确定的修改方案如下：
 
 ## 让 gt 方块能根据 metadata 获取不透光度
-添加一个 HashMap，让 gt 方块在实体被卸载的时候能够依据它的 metadata 来获取不透光度。
-目前这个 HashMap 只会在实体加载的时候进行更新。
+0.2.5 之后直接通过 ASM 向 MC 的区块数据中注入了 GT 方块不透光度的数据，目前测试下来应该是完全解决了这个问题。由于使用了 ASM 向原版注入了代码，可能会和其他 mod 存在兼容性问题，如果遇到这个问题可以在 `config\gregtech\asm.ini` 中关闭 `transformer:gregtech.asm.transformers.Minecraft_LightOpacityFix_CH` 项来禁用这些注入代码，并把错误报告提交到 [issues](https://github.com/CHanzyLazer/gregtech6-CH_Edition/issues) 或者到 qq 群（752292640）中告诉我。
 
-考虑到依旧存在极少部分的方块即使是同一个 metadata 也有可能会有不同的不透光度，因此这个方法依旧会存在不透光度错误的可能性（但是简单测试并没有发现这个问题）。这里在 [cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg) 中提供一个选项 `disable_GT_block_lightopacity` 来完全关闭 GT 方块的的不透明度，可以完全避免这个问题（当然如果没有遇到卡顿不建议开启这个选项）。
+[cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg) 中依旧提供一个选项 `disable_GT_block_lightopacity` 来完全关闭 GT 方块的的不透明度，由于 GT 原版的不透光度经常失效，因此这样可以得到和原版一样的不透光度效果。
+在 `config\gregtech\asm.ini` 中关闭不透光度相关的代码注入后 cfg 配置文件中的设置会自动失效，统一变为完全关闭不透光度的结果。
 
 ## 在加载 gt 方块时强制更新不透光度
 由于当服务端存储的光照不正确时会造成更加严重的卡顿，这里在加载 gt 方块时会强制更新它的不透光度来保证服务端存储的光照值正确。
