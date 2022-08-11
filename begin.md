@@ -1,12 +1,12 @@
 # 如何开始
-下载地址 [Release](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/tag/v6.14.23-CH-0.2.1)
+下载地址 [Release](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/tag/v6.15.01-CH-0.2.4)
 ，包含：
-- mod 本体 [gregtech_1.7.10-6.14.23-CH-0.2.1.jar](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.14.23-CH-0.2.1/gregtech_1.7.10-6.14.23-CH-0.2.1.jar),
-- 默认配置文件 [gregtech_1.7.10-6.14.23-CH-0.2.1-defaultConfigPack.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.14.23-CH-0.2.1/gregtech_1.7.10-6.14.23-CH-0.2.1-defaultConfigPack.zip),
-- 此版本专用的 OmniOcular 配置文件 [gregtech_1.7.10-6.14.23-CH-0.2.1-OmniOcular_CH.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.14.23-CH-0.2.1/gregtech_1.7.10-6.14.23-CH-0.2.1-OmniOcular_CH.zip),
-- 此版本额外增加文本的汉化文件 [gregtech_1.7.10-6.14.23-CH-0.2.1-langrage_CH.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.14.23-CH-0.2.1/gregtech_1.7.10-6.14.23-CH-0.2.1-langrage_CH.zip)
+- mod 本体 [gregtech_1.7.10-6.15.01-CH-0.2.4.jar](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.15.01-CH-0.2.4/gregtech_1.7.10-6.15.01-CH-0.2.4.jar),
+- 默认配置文件 [gregtech_1.7.10-6.15.01-CH-0.2.4-defaultConfigPack.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.15.01-CH-0.2.4/gregtech_1.7.10-6.15.01-CH-0.2.4-defaultConfigPack.zip),
+- 此版本专用的 OmniOcular 配置文件 [gregtech_1.7.10-6.15.01-CH-0.2.4-OmniOcular_CH.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.15.01-CH-0.2.4/gregtech_1.7.10-6.15.01-CH-0.2.4-OmniOcular_CH.zip),
+- 此版本额外增加文本的汉化文件 [gregtech_1.7.10-6.15.01-CH-0.2.4-langrage_CH.zip](https://github.com/CHanzyLazer/gregtech6-CH_Edition/releases/download/v6.15.01-CH-0.2.4/gregtech_1.7.10-6.15.01-CH-0.2.4-langrage_CH.zip)
 
-和原版一样，此版本需要 [Minecraft Forge 1614](https://files.minecraftforge.net/maven/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar) 
+和原版一样，此版本需要 [Minecraft Forge 1614](https://files.minecraftforge.net/maven/net/minecraftforge/forge/1.7.10-10.13.4.1614-1.7.10/forge-1.7.10-10.13.4.1614-1.7.10-installer.jar)
 和前置 mod [CodeChickenCore](https://gregtech.overminddl1.com/codechicken/CodeChickenCore/1.7.10-1.0.7.47/CodeChickenCore-1.7.10-1.0.7.47-universal.jar) 以及 [CodeChickenLib](https://gregtech.overminddl1.com/codechicken/CodeChickenLib/1.7.10-1.1.3.140/CodeChickenLib-1.7.10-1.1.3.140-universal.jar)
 
 更新可以参看 [**Changelog**](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/changelog)， **注意其中某些内容可能会剧透**
@@ -40,5 +40,5 @@
 ## 注意事项
 由于改动比较激进，进行版本更新或者配置文件修改可能会导致存档损坏，注意存档备份
 
-由于精力有限，只对于小版本更新，如 `0.2` 到 `0.2.1` 的更新会考虑更新的兼容性，而大版本更新不会考虑
+由于精力有限，只对于小版本更新，如 `0.2` 到 `0.2.1` 的更新会考虑更新的兼容性，而大版本更新可能不会考虑
 
