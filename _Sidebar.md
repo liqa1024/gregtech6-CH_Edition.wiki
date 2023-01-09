@@ -3,8 +3,9 @@
 - [TODO](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/todo)
 - 数据细节
   - [json 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_json)
+    - [修改 GT 实体方块](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/multitileentity)
+    - [物品含有材料修改](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/material)
     - [合成表介绍](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/recipe)
-    - [附加：材料](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/additional_material)
   - [cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg)
   - [效率计算](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/efficiency)
   - [涡轮类](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/motor)
