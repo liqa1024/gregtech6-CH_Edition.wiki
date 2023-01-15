@@ -67,7 +67,20 @@ GT 的实体方块的许多参数都使用 NBT 格式存储，其中参数（NBT
 
 
 ## 添加
-在 `appendBefore` 或者 `appendAfter` 项中添加条目即可实现添加自定义的实体方块，由于不常用这里**不提供**缺省值的支持，也就是**所有的条目都必须要设置**。其中 `appendBefore` 表示在给定的 ID 前添加自定义的实体方块，`appendAfter` 表示在给定的 ID 后添加自定义的实体方块。支持参数和修改的相同。
+在 `appendBefore` 或者 `appendAfter` 项中添加条目即可实现添加自定义的实体方块，由于不常用这里**不提供**缺省值的支持，也就是**所有的条目都必须要设置**。其中 `appendBefore` 表示在给定的 ID 前添加自定义的实体方块，`appendAfter` 表示在给定的 ID 后添加自定义的实体方块。
+
+支持的修改参数有：
+- `beforeID` 或 `afterID`：添加的实体在哪个实体的前面或后面，必须
+- `ID`：需要修改的实体方块的 ID，必须
+- `localised`：实体方块的英文名称，默认为 null，必须（不设置合理值会报错）
+- `categoricalName`：实体方块的分类名称，默认为 null
+- `creativeTabID`：实体方块在创造模式选项卡的位置 ID，默认为 20001（一般机器）
+- `class`：实体方块的类名称，需要完整类名，默认为 "gregapi.tileentity.machines.MultiTileEntityBasicMachine"（一般机器）
+- `blockMetaData`：这里用于设置实体方块的挖掘等级，默认为 0
+- `stackSize`：实体方块的最大堆叠数目，默认为 64
+- `block`：实体方块的方块种类，可选 "metal", "metalChips", "metalWires", "machine", "wooden", "bush", "stone", "wool", "TNT", "utilMetal", "utilStone", "utilWood", "utilWool", "hive"，默认为 "machine"
+- `parameters`：实体方块的参数（NBT）`json 对象` 格式，默认为空
+- `recipe`：实体方块的合成表，格式可以参看 [合成表介绍](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/recipe)，默认为空（不可合成）
 
 例子：
 ```json
@@ -134,6 +147,10 @@ GT 的实体方块的许多参数都使用 NBT 格式存储，其中参数（NBT
 ```
 在这个例子中在青铜熔炉（ID：20001）前添加了一个石头熔炉并分配了 20000 作为其 ID，输入为 8 HU/t；在碳化钨熔炉（ID：20004）后添加了一个钨熔炉，并分配了 20005 作为其 ID，输入为 4096 HU/t。
 注意分配的 ID 不能是已有的实体方块的 ID，"gt.invsidein" 等设置输入输出方向的 NBT 直接参照的其他熔炉进行设置。
+
+
+## DEBUG
+可以在 `.minecraft/logs/gregtech.log` 中查看修改是否成功（关键词：`MTE REGISTRY ERROR`）。
 
 
 全部放在一起的例子：
@@ -220,6 +237,3 @@ GT 的实体方块的许多参数都使用 NBT 格式存储，其中参数（NBT
 }
 ```
 
-
-## DEBUG
-可以在 `.minecraft/logs/gregtech.log` 中查看修改是否成功（关键词：`MTE REGISTRY ERROR`）。
