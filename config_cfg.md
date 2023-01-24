@@ -3,19 +3,19 @@
 
 | `gtch.cfg`                            | 解释                                                                                                      |
 |---------------------------------------|---------------------------------------------------------------------------------------------------------|
-| `enableChange_machine_kinetic`        | 是否应用对动能机器的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）                                            |
-| `enableChange_machine_machines1`      | 是否应用对`mechines1`类型机器（前期的配方处理机器，例如破碎机，离心机等）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）           |
-| `enableChange_machine_machines2`      | 是否应用对`mechines2`类型机器（中期的配方处理机器，例如压模机，电解机等）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）           |
-| `enableChange_machine_machines3`      | 是否应用对`mechines3`类型机器（后期的配方处理机器，例如物质复制机等）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）             |
-| `enableChange_machine_machines4`      | 是否应用对`mechines4`类型机器（特殊的配方处理机器，例如高压釜，凝结器等）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）           |
-| `enableChange_machine_multiblocks`    | 是否应用对多方快机器的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）                                           |
-| `enableChange_machine_unsorted1`      | 是否应用对`unsorted1`类型机器（各种燃烧室，热交换器，蒸汽锅炉，蒸汽涡轮，蒸汽引擎，燃油引擎）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件） |
-| `enableChange_machine_unsorted2`      | 是否应用对`unsorted2`类型机器（各种和电相关的机器，例如发电机等）的数据修改，如果关闭则完全按照原版（包括机器数据也不会读取配置文件）               |
-| `sneaking_mount_cover` | 是否需要潜行来安装覆盖板                                                                             |
-| `disable_all_storage_powerconducting` | 是否尝试禁用所有的容器（包括其他mod的）存储能量流体                                                                             |
 | `colour_mix_base_ratio` | 染料颜色混合基底原本颜色的占比，0 到 1，越高基底原本颜色占比越高。对应染料吸收基底发出光线这一效应的消弱程度                              |
 | `colour_mix_paint_ratio` | 染料颜色混合染料本身颜色占比，0 到 1，越高染料本身颜色占比越高。对应粉末性染料覆盖原本颜色这一效应的程度                                |
 | `mark_ratio` | 标记的对比度，0 到  1，越高标记越明显                                                                    |
+| `disable_all_storage_powerconducting` | 是否尝试禁用所有的容器（包括其他mod的）存储能量流体                                                                             |
+| `enableGT6U` | 是否启用 GT6U 的部分                                                                             |
+| `debugging` | 是否启用 debug 模式                                                                             |
+| `sneaking_mount_cover` | 是否需要潜行来安装覆盖板                                                                             |
+| `enableChangeLoader_MultiTileEntities` | 是否开启对 MultiTileEntities 的 loader 的修改（包括 GTCH，GT6U 以及自定义的修改）                                                |
+| `enableChangeLoader_fluids` | 是否开启对 fluids 的 loader 的修改（包括 GTCH，GT6U 以及自定义的修改）                                                |
+| `maximum_grouped_multi` | 调整并行 tick 的时候，对所有的 tick 进行分组的数目的大小限制，这里调整的是相对于并行线程数目的倍数（如设为 10，并行线程数为 8，则最大分组数目为 80）                                                  |
+| `minimum_group_size` | 调整并行 tick 的时候，对所有 tick 进行分组时，每组的最少的 tick 数目。对于超大规模的存档可以尝试设置更大的数值。                       |
+| `override_tick_thread` | 重写并行 tick 的线程数目，设置大于 0 的值来进行重写，默认为 `cpu 线程数/2 + 1`。 更大的值可能会有更高的 cpu 占用以及更低的 mspt，可以尝试设置超过 cpu 线程数的值。                      |
+| `item_nbt_sensor` | 是否在物品形式时保留传感器的 NBT 数据，原版默认开启，这里默认关闭                              |
 | `disable_GT_block_lightopacity` | 完全禁用 GT 方块的不透光度，如果依旧存在光照更新的卡顿可以尝试开启                                                                    |
 | `disable_GT_rerender` | 完全禁用 GT 的渲染更新，如果完全不在意机器的材质显示的即时性可以开启，可以缓解渲染更新造成的间歇卡顿                                               |
 | `rerender_all` | 全部的渲染更新都会立即执行，如果在意延迟渲染更新可以开启此项，回到原版的渲染更新逻辑，在机器密度很高时会有严重的掉帧卡顿，在 `disable_GT_rerender` 开启后此项无效 |
@@ -25,14 +25,11 @@
 | `rerender_main_length` | 尝试重新渲染玩家朝向区块的距离，如果为 4 则会尝试重新渲染包括玩家本身所在的区块，向朝向延申共 4 个区块                                            |
 | `rerender_main_tick` | 尝试重新渲染玩家朝向区块所占的 tick 数，越高则有越多的 tick 比例用于重新渲染玩家朝向的区块                                                          |
 | `rerender_sleep_tick` | 尝试重新渲染时休眠不进行操作所占的 tick 数，越高则有越多的 tick 比例用于休眠，可以获得更长的渲染延迟和更高的平均帧数                              |
-| `item_nbt_sensor` | 是否在物品形式时保留传感器的 NBT 数据，原版默认开启，这里默认关闭                              |
+
 
 
 | `machines.cfg`             | 解释                                                           |
 |----------------------------|--------------------------------------------------------------|
-| `enableChange_boiler`      | 是否应用修改后的锅炉类，如果关闭则其工作机制变回原本，不过依旧会读取配置文件的数据   |
-| `enableChange_motor`       | 是否应用修改后的涡轮类机器类，如果关闭则机制变回原本，不过依旧会读取配置文件的数据 |
-| `enableChange_basicmachine`| 是否应用修改后的基础机器类（配方处理机器），如果关闭则机制变回原本，不过依旧会读取配置文件的数据 |
-| `enableChange_rotation`    | 是否应用修改后的旋转机器类（变速箱），如果关闭则机制变回原本，不过依旧会读取配置文件的数据 |
-| `motor_explode_check`      | 涡轮类机器是否进行爆炸检测（淋雨，着火等，不包括过载爆炸）                         |
 | `motor_explode_by_length`  | 大型涡轮类机器改变长度是否会检测爆炸                                           |
+| `motor_explode_by_plunger`  | 涡轮类机器是否会因为使用搋子清除内部的流体发生爆炸                                           |
+| `motor_explode_check`      | 涡轮类机器是否进行爆炸检测（淋雨，着火等，不包括过载爆炸）                         |
