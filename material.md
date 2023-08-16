@@ -31,3 +31,16 @@
 `.minecraft\config\gregtech\materiallist.log`；冒号后为材料数量，支持浮点数输入，与 tooltip 显示的材料数目相同
 
 同样由于 GT6 的设置材料的机制，对于同一个物品，先设置的会覆盖后设置的
+
+如果需要移除某个物品的所有材料，则需要在 `IM_Init` 中为其添加名为 `NULL` 的材料即可，即在原本的材料添加前就注册了 `NULL` 材料，则后续的材料添加都会失效。如下：
+```json
+{
+  "IM_Init":[
+    {
+      "data":["NULL:0.0"],
+      "item":"gregtech:gt.multitileentity:10041"
+    }
+  ],
+  "IM_PostInit":[]
+}
+```
