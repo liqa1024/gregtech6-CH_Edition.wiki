@@ -4,9 +4,9 @@
 此版本对原版的流体管道进行了较大的改动，主要是添加了一种流速稳定的流体管道，添加可以使用活动扳手设置流体管道优先输出方向或者限制输出方向，防止流体倒流的优化，限制管道流速的解决方案，管道染色和填充建筑泡沫的优化。
 
 ## 原版流体管道
-![pipe_or.png](picture/pipe_or.png)
+![pipe_or.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/pipe_or.png)
 默认情况下流体管道逻辑基本和原版一致，
-管道间运输流体的主要逻辑是：检测自己存储流体量 $a$ 和相邻的流体量 $b$，（如果 $a>b$）尝试向相邻管道运输 $(a-b)/2$ 的流体（实际运输 $\lceil (a+b)/2 \rceil - b$ 的流体）。
+管道间运输流体的主要逻辑是：检测自己存储流体量 $a$ 和相邻的流体量 $b$，（如果 $a \gt b$）尝试向相邻管道运输 $(a-b)/2$ 的流体（实际运输 $\lceil (a+b)/2 \rceil - b$ 的流体）。
 运输完后如果自身还有超过一半的流体，则将超出的流体再次分发给周围的管道（会防止倒流，让管道达到标定的最高流速）。
 
 由于有检测管道压力来传递流体，因此原版流体管道（默认情况）有以下特点：
@@ -14,10 +14,10 @@
 - 分叉后不能均分流体
 - 流速不稳定
 
-![pipe_or_123.png](picture/pipe_or_123.png)
+![pipe_or_123.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/pipe_or_123.png)
 
 ## 稳定流速管道
-![pipe_rb.png](picture/pipe_rb.png)
+![pipe_rb.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/pipe_rb.png)
 可以通过潜行使用扳手，来为流体管道装上物品栏中的橡胶圈，可以使得流体管道流速稳定（故也称`橡胶圈管道`，tooltips 中也有提到这个方法）。
 
 目前数据如下表：
@@ -36,10 +36,10 @@
 ### 绝对的均分流体
 对于分叉的情况，会进行绝对的均分流体，对于不能整除的情况，会进行带有记忆的循环分配，因此可以进行绝对的均分流体。
 
-![pipe_rb_123.png](picture/pipe_rb_123.png)
+![pipe_rb_123.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/pipe_rb_123.png)
 
 ## 输出面调整
-![pipe_pri_lim.png](picture/pipe_pri_lim.png)
+![pipe_pri_lim.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/pipe_pri_lim.png)
 
 可以使用活动扳手调整输出面为 `优先输出`（短箭头），`限制输出`（长箭头），或者 `默认模式`（没有箭头），原版流体管道和稳定流速管道都可以进行设置。
 可以通过 [cfg 配置文件](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/config_cfg) 中的 `mark_ratio` 选项来修改这个标记的对比度。
@@ -55,7 +55,7 @@
 禁止向设定的限制输出方向输入流体。
 
 ## 管道染色
-![cover.png](picture/cover.png)
+![cover.png](https://github.com/CHanzyLazer/gregtech6-CH_Edition/wiki/picture/cover.png)
 
 优化了原版的染色系统，现在染色管道更加科学好看了。
 染色的管道放置时会自动连接周围相同颜色的管道，自动连接可以连接的机器，并且不自动连接不同颜色的管道，其他的线缆，轴也有这个功能。（没有染色的则依旧是原版的逻辑，这里不再赘述）
